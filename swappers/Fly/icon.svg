@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 200 200">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-2);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-5 {
+        fill: #fff;
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="107.6" y1="180.6" x2="107.6" y2="113.9" gradientTransform="translate(0 199.9) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".5" stop-color="#9f66d8"/>
+      <stop offset=".9" stop-color="#7138ea"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="100" y1="116.3" x2="100" y2="102.7" gradientTransform="translate(0 199.9) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#844be2"/>
+      <stop offset=".8" stop-color="#9f66d8"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-3" x1="52" y1="93.1" x2="148" y2="93.1" gradientTransform="translate(0 199.9) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#7138eb"/>
+      <stop offset=".6" stop-color="#7138eb"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="107.6" y1="19.2" x2="107.6" y2="99.9" gradientTransform="translate(0 199.9) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset=".3" stop-color="#7138eb"/>
+      <stop offset=".9" stop-color="#9f66d8"/>
+    </linearGradient>
+  </defs>
+  <circle class="cls-5" cx="100" cy="100" r="99.8"/>
+  <g>
+    <path class="cls-1" d="M107.9,86.4L67.2,19.3l80.8,80.7-40.1-13.6Z"/>
+    <path class="cls-3" d="M52,100l55.9-13.6,40.1,13.6H52Z"/>
+    <path class="cls-4" d="M52,100h96l-40.1,13.6-55.9-13.6Z"/>
+    <path class="cls-2" d="M107.9,113.6l40.1-13.6-80.8,80.7,40.7-67.1Z"/>
+  </g>
+</svg>
